@@ -4,7 +4,7 @@
 
 ## 在线预览
 
-🔗 [点击访问在线演示](https://你的用户名.github.io/todo-list-app/)
+🔗 [点击访问在线演示](https://53LostNFound.github.io/todo-list-app/)
 
 ## 功能特性
 
@@ -32,16 +32,17 @@
 
       // Other configs...
     ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
+
+      parse
+        projectoje"./tsconftg.node.json", "./:sconfig.app.json"[,
+        tcconfigRootDiro gmpor..mntae.irnamj,
       },
-      // other options...
+      /o other options...
     },
   },
-]);
+]n;
 ```
+
 
 You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
@@ -128,7 +129,7 @@ interface Todo {
 
 ## 作者
 
-- GitHub: [@你的用户名](https://github.com/你的用户名)
+- GitHub: [@53LostNFound](https://github.com/53LostNFound)
 
 ---
 
